@@ -1,32 +1,39 @@
-# React + TypeScript + Vite
+# My Deskfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive, notebook-and-desk-themed personal portfolio — flip through a virtual notebook sitting on a desk, complete with a pull-cord light switch and scattered desk stickers.
 
-Currently, two official plugins are available:
+## Concept
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Instead of a traditional scrolling page, the portfolio presents an "About Me" and project showcase inside a book-style notebook component that opens and turns pages, styled to look like a physical desk scene (complete with ambient stickers: coffee cup, terminal, floppy disk, rocket, and a "SHIPPED" stamp).
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** + **TypeScript**
+- **Vite** — build tool and dev server
+- **[deskfolio](https://www.npmjs.com/package/deskfolio)** — the notebook/page-flip component library powering the core interaction
+- **[pullcord](https://www.npmjs.com/package/pullcord)** — the light-switch pull-cord toggle for light/dark ambiance
+- **Motion (Framer Motion)** — animations
+- Custom SVG stickers for desk decoration (`src/deskfolio/stickers.tsx`)
 
-## Expanding the Oxlint configuration
+## Project Structure
+## Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+Install dependencies:
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Run the dev server:
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+Build for production:
+
+```bash
+npm run build
+```

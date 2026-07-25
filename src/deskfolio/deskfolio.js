@@ -2059,11 +2059,11 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
   /* @__PURE__ */ e("span", { className: "df-cover-band", "aria-hidden": "true" }),
   /* @__PURE__ */ i("div", { className: "df-cover-label", children: [
     /* @__PURE__ */ i("span", { className: "df-cover-mark", "aria-hidden": "true", children: [
-      /* @__PURE__ */ e("span", { className: "df-cover-mono", children: "MS" }),
+      /* @__PURE__ */ e("span", { className: "df-cover-mono", children: "SR" }),
       /* @__PURE__ */ e("svg", { className: "df-cover-cursor", viewBox: "0 0 24 24", fill: "currentColor", children: /* @__PURE__ */ e("path", { d: "M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z" }) })
     ] }),
-    /* @__PURE__ */ e("p", { className: "df-cover-title", children: "portfolio" }),
-    /* @__PURE__ */ e("span", { className: "df-cover-sub", children: "design + code" }),
+    /* @__PURE__ */ e("p", { className: "df-cover-title", children: "Sahil Ransing" }),
+    /* @__PURE__ */ e("span", { className: "df-cover-sub", children: "devops + code" }),
     /* @__PURE__ */ e("span", { className: "df-cover-lines", "aria-hidden": "true" })
   ] }),
   /* @__PURE__ */ i("span", { className: "df-cover-hint", children: [
@@ -2081,7 +2081,7 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       /* @__PURE__ */ e("span", { className: "df-heart", "aria-hidden": "true", children: "♡" })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-about-head", children: [
-      /* @__PURE__ */ e("span", { className: "df-avatar", children: /* @__PURE__ */ e("img", { src: "/mort-profile.webp", alt: "Mort", loading: "lazy", decoding: "async" }) }),
+      /* @__PURE__ */ e("span", { className: "df-avatar", children: /* @__PURE__ */ e("img", { src: "/sahil-profile.jpg", alt: "Sahil Ransing", loading: "lazy", decoding: "async" }) }),
       /* @__PURE__ */ i("div", { children: [
         /* @__PURE__ */ e(ue, { className: "df-name", placeholder: "your name", initial: "Sahil Ransing" }),
         /* @__PURE__ */ i("span", { className: "df-role", children: [
