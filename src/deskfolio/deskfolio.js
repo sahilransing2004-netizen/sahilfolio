@@ -1022,7 +1022,7 @@ const Be = Mt.map((t) => ({ id: t.id, name: t.name })), Ye = (t) => /sticker-(cu
 ] }), m0 = (t) => /* @__PURE__ */ i("svg", { viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", ...t, children: [
   /* @__PURE__ */ e("path", { d: "M10 13a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1" }),
   /* @__PURE__ */ e("path", { d: "M14 11a5 5 0 0 0-7.1 0l-2 2a5 5 0 0 0 7.1 7.1l1.1-1.1" })
-] }), He = "https://github.com/mortspace", ut = "df-dev-activity-link";
+] }), He = "https://github.com/sahilransing2004-netizen", ut = "df-dev-activity-link";
 function g0(t) {
   const r = t.trim();
   return r ? /^[a-z][a-z0-9+.-]*:\/\//i.test(r) ? r : `https://${r}` : He;
@@ -2083,10 +2083,10 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
     /* @__PURE__ */ i("div", { className: "df-about-head", children: [
       /* @__PURE__ */ e("span", { className: "df-avatar", children: /* @__PURE__ */ e("img", { src: "/mort-profile.webp", alt: "Mort", loading: "lazy", decoding: "async" }) }),
       /* @__PURE__ */ i("div", { children: [
-        /* @__PURE__ */ e(ue, { className: "df-name", placeholder: "your name", initial: "Mort" }),
+        /* @__PURE__ */ e(ue, { className: "df-name", placeholder: "your name", initial: "Sahil Ransing" }),
         /* @__PURE__ */ i("span", { className: "df-role", children: [
           /* @__PURE__ */ e(pe, {}),
-          " front-end developer"
+          " DevOps & MLOps"
         ] })
       ] })
     ] }),
@@ -2095,7 +2095,7 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       {
         className: "df-edit--body",
         placeholder: "a little about you…",
-        initial: "I design and build playful interface components that move like real things. I love the tiny details that make software feel alive."
+        initial: "Final-year ECE student building toward DevOps and MLOps. I turn messy infra problems into scripts, pipelines, and dashboards that run in production."
       }
     ) }),
     /* @__PURE__ */ e("p", { className: "df-label df-label--push", children: "currently…" }),
@@ -2117,12 +2117,12 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
         " i build with"
       ] }),
       /* @__PURE__ */ i("ul", { className: "df-tags", children: [
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "React" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "TypeScript" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "Motion" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "SVG" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "CSS" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "Canvas" })
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Python" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Docker" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Bash" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Linux" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "FastAPI" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Git" })
       ] })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-card", children: [
@@ -2131,10 +2131,10 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
         " i care about"
       ] }),
       /* @__PURE__ */ i("ul", { className: "df-tags df-tags--blush", children: [
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "micro-interactions" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "motion design" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "accessibility" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "design systems" })
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "automation" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "CI/CD" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "reliability" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "clean pipelines" })
       ] })
     ] })
   ] }, "p1"),
@@ -2143,17 +2143,17 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
     /* @__PURE__ */ e("h3", { className: "df-hello", children: "selected work" }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
-        /* @__PURE__ */ e($e, { href: "#/pullcord", variant: 0, children: "PullCord" }),
-        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "theme toggle" })
+        /* @__PURE__ */ e($e, { href: "#/pullcord", variant: 0, children: "Pune AQI Dashboard" }),
+        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "live air quality" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "A ceiling pull-cord on a real Verlet rope. Tug it to fire any action." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Real-time AQI dashboard built with Dash and Plotly, using the AQICN API." })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
-        /* @__PURE__ */ e($e, { href: "#/animaps", variant: 2, children: "AniMaps" }),
-        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "map videos" })
+        /* @__PURE__ */ e($e, { href: "#/animaps", variant: 2, children: "Sales & Revenue Dashboard" }),
+        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "analytics" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Animated travel-map videos for reels and route explainers. Fly the camera, draw the trail, then export." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Multi-page Dash dashboard analyzing sales and revenue trends." })
     ] })
   ] }, "p2"),
   // spread 2 right: more work
@@ -2162,17 +2162,17 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
     /* @__PURE__ */ e("h3", { className: "df-hello df-hello--lilac", children: "more work" }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
-        /* @__PURE__ */ e($e, { href: "#/blob", variant: 3, children: "Blob" }),
-        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "mascot" })
+        /* @__PURE__ */ e($e, { href: "#/blob", variant: 3, children: "HeartScript" }),
+        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "ECG research" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "A squishy jelly mascot that reacts and emotes inside a log-out modal." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Final-year research project applying MAE and SimCLR to ECG classification on PTB-XL." })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
-        /* @__PURE__ */ e($e, { href: "#/deskfolio", variant: 1, children: "DeskFolio" }),
-        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "you're reading it" })
+        /* @__PURE__ */ e($e, { href: "#/deskfolio", variant: 1, children: "Smart Doc Extractor" }),
+        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "OCR + FastAPI" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "A little book that blooms open, turns its pages on a spring, and shuts again. This one." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "FastAPI OCR service, Dockerized, tested with pytest, deployed on Render." })
     ] }),
     /* @__PURE__ */ i("p", { className: "df-sig", children: [
       "…and more on the shelf ",
@@ -2186,22 +2186,22 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       /* @__PURE__ */ i("li", { className: "df-xp-row", children: [
         /* @__PURE__ */ e("span", { className: "df-xp-dot", "aria-hidden": "true" }),
         /* @__PURE__ */ i("div", { children: [
-          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Independent UI Developer" }),
-          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "FeralUI · now" })
+          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Aspiring DevOps Engineer" }),
+          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "Self-Directed Roadmap · 2026 to now" })
         ] })
       ] }),
       /* @__PURE__ */ i("li", { className: "df-xp-row", children: [
         /* @__PURE__ */ e("span", { className: "df-xp-dot", "aria-hidden": "true" }),
         /* @__PURE__ */ i("div", { children: [
-          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Front-end Developer" }),
-          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "Lunar Interfaces · 2023 to 2025" })
+          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Infra & Automation Nerd" }),
+          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "Personal Projects · 2025 to now" })
         ] })
       ] }),
       /* @__PURE__ */ i("li", { className: "df-xp-row", children: [
         /* @__PURE__ */ e("span", { className: "df-xp-dot", "aria-hidden": "true" }),
         /* @__PURE__ */ i("div", { children: [
-          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Junior Front-end Developer" }),
-          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "Pixelmint Studio · 2021 to 2023" })
+          /* @__PURE__ */ e("p", { className: "df-xp-role", children: "Cloud-Curious Student" }),
+          /* @__PURE__ */ e("p", { className: "df-xp-meta", children: "MIT ADT University · 2023 to 2027" })
         ] })
       ] })
     ] })
@@ -2218,25 +2218,25 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       {
         className: "df-edit--body",
         placeholder: "a friendly note…",
-        initial: "Got a project, a question, or just want to talk shop? I'd love to hear from you."
+        initial: "Open to internships and DevOps/MLOps roles. Feel free to reach out."
       }
     ),
     /* @__PURE__ */ i("ul", { className: "df-links", children: [
-      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://github.com/mortspace", target: "_blank", rel: "noreferrer", children: [
+      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://github.com/sahilransing2004-netizen", target: "_blank", rel: "noreferrer", children: [
         /* @__PURE__ */ e(A0, {}),
         " GitHub"
       ] }) }),
-      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://www.npmjs.com/~moratspace", target: "_blank", rel: "noreferrer", children: [
+      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://www.linkedin.com/in/sahil-ransing-861116374", target: "_blank", rel: "noreferrer", children: [
         /* @__PURE__ */ e(T0, {}),
-        " npm"
+        " LinkedIn"
       ] }) }),
-      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://x.com/SolutionB2u", target: "_blank", rel: "noreferrer", children: [
+      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://leetcode.com/u/Sahil_Ransing/", target: "_blank", rel: "noreferrer", children: [
         /* @__PURE__ */ e($0, {}),
-        " X"
+        " LeetCode"
       ] }) }),
-      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://dribbble.com/Solution-B", target: "_blank", rel: "noreferrer", children: [
+      /* @__PURE__ */ e("li", { children: /* @__PURE__ */ i("a", { className: "df-link", href: "https://www.instagram.com/sensoor_09/", target: "_blank", rel: "noreferrer", children: [
         /* @__PURE__ */ e(O0, {}),
-        " Dribbble"
+        " Instagram"
       ] }) })
     ] }),
     /* @__PURE__ */ i("p", { className: "df-sig", children: [
@@ -2338,7 +2338,7 @@ function z0() {
     const f = window.matchMedia("(max-width: 760px)"), C = () => h(f.matches);
     return C(), f.addEventListener("change", C), () => f.removeEventListener("change", C);
   }, []);
-  const m = Math.min(800, Math.round(t.w * 0.82)), u = Math.max(150, Math.round(m / 2)), l = Math.round(u * 1.34), v = Math.min(1, t.h / (l + 376)), I = 380, w = 509, g = Math.min(t.w * 0.8, t.h * 0.5 / 1.34), T = g / I, O = { pageW: I, pageH: w, scale: T, w: Math.round(g), h: Math.round(g * 1.34) }, [D] = M(() => bt[Math.floor(Math.random() * bt.length)]), [A, Y] = M(D.coverId), Z = Xe.find((f) => f.id === A) ?? Xe[0], [F, _] = M(D.bgId), S = Pe.find((f) => f.id === F) ?? Pe[0];
+  const m = Math.min(800, Math.round(t.w * 0.82)), u = Math.max(150, Math.round(m / 2)), l = Math.round(u * 1.34), v = Math.min(1, t.h / (l + 376)), I = 460, w = 616, g = Math.min(t.w * 0.8, t.h * 0.5 / 1.34), T = g / I, O = { pageW: I, pageH: w, scale: T, w: Math.round(g), h: Math.round(g * 1.34) }, [D] = M(() => bt[Math.floor(Math.random() * bt.length)]), [A, Y] = M(D.coverId), Z = Xe.find((f) => f.id === A) ?? Xe[0], [F, _] = M(D.bgId), S = Pe.find((f) => f.id === F) ?? Pe[0];
   W(() => {
     var U;
     const f = Pe.find((X) => X.id === D.bgId), C = (U = /url\(['"]?([^'")]+)/.exec(String((f == null ? void 0 : f.style.backgroundImage) ?? ""))) == null ? void 0 : U[1], H = (C ? [...dt, C] : dt).map(pt);
@@ -2667,15 +2667,15 @@ function z0() {
     ) }),
     d ? /* @__PURE__ */ e("p", { className: "tagline", children: "This component is best experienced on desktop. The desktop preview unlocks the full set of interactions, customizations, and effects." }) : /* @__PURE__ */ i("div", { className: "tagline deskfolio-writeup", children: [
       /* @__PURE__ */ i("div", { className: "df-writeup-intro", children: [
-        /* @__PURE__ */ e("h1", { className: "df-writeup-name", children: "DeskFolio" }),
-        /* @__PURE__ */ e("p", { className: "df-writeup-tagline", children: "A pocket-sized portfolio that opens like a book." }),
-        /* @__PURE__ */ e("p", { className: "df-writeup-copy", children: "Built as a cute artist showcase with draggable desk pieces and editable stickers. What began as a journal idea quietly turned into a portfolio." }),
-        /* @__PURE__ */ e("p", { className: "df-writeup-copy df-writeup-aside", children: "I was going to name it Cutefolio, but someone had already used it." })
+        /* @__PURE__ */ e("h1", { className: "df-writeup-name", children: "Smart Doc Extractor" }),
+        /* @__PURE__ */ e("p", { className: "df-writeup-tagline", children: "OCR-powered document extraction, deployed and production-ready." }),
+        /* @__PURE__ */ e("p", { className: "df-writeup-copy", children: "A FastAPI backend using Tesseract OCR to pull structured text from scanned documents, fully Dockerized with automated pytest coverage, deployed live on Render." }),
+        
       ] }),
       /* @__PURE__ */ i("div", { className: "df-writeup-pills", "aria-label": "Deskfolio notes", children: [
-        /* @__PURE__ */ e("span", { className: "df-writeup-pill df-writeup-pill--orange", children: "Long-press edits" }),
-        /* @__PURE__ */ e("span", { className: "df-writeup-pill df-writeup-pill--green", children: "Freepik + hand-built assets" }),
-        /* @__PURE__ */ e("span", { className: "df-writeup-pill df-writeup-pill--blue", children: "React + motion.dev" })
+        /* @__PURE__ */ e("span", { className: "df-writeup-pill df-writeup-pill--orange", children: "FastAPI + Docker" }),
+        /* @__PURE__ */ e("span", { className: "df-writeup-pill df-writeup-pill--green", children: "Tesseract OCR" }),
+        /* @__PURE__ */ e("span", { className: "df-writeup-pill df-writeup-pill--blue", children: "pytest + Render" })
       ] }),
       /* @__PURE__ */ i("div", { className: "df-howto", children: [
         /* @__PURE__ */ i("div", { className: "df-howto-frame", children: [
